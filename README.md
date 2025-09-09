@@ -1,0 +1,1 @@
+A responsive HTML & CSS clone of Khamsat, replicating its layout and design. This project demonstrates front-end skills in structuring web pages, styling components, and creating a user-friendly interface.
